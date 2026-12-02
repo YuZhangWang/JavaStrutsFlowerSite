@@ -30,7 +30,7 @@
 | 原始目录 | `Java/20StrutsFlowerSite` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaStrutsFlowerSite`](https://github.com/YuZhangWang/JavaStrutsFlowerSite) |
-| 配套博客 | [Struts Flower Site](https://yuzhang.wang/project-java-struts-flower-site/) |
+| 配套博客 | [Struts Flower Site](https://yuzhang.wang/284-java-struts-flower-site/) |
 
 ## 目录结构
 
@@ -122,7 +122,7 @@ public class Test
 
 ## 相关文章
 
-- 博客文章：[Struts Flower Site](https://yuzhang.wang/project-java-struts-flower-site/)
+- 博客文章：[Struts Flower Site](https://yuzhang.wang/284-java-struts-flower-site/)
 - GitHub 仓库：[JavaStrutsFlowerSite](https://github.com/YuZhangWang/JavaStrutsFlowerSite)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
